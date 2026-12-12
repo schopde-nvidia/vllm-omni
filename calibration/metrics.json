@@ -1,0 +1,16 @@
+{
+  "model": "/work/model",
+  "device": "NVIDIA GeForce RTX 5090",
+  "seed": 42,
+  "steps": 16,
+  "size": [
+    512,
+    512
+  ],
+  "ssim": 0.8809821009635925,
+  "psnr": 24.636690139770508,
+  "thresholds": {
+    "ssim": null,
+    "psnr": null
+  }
+}
