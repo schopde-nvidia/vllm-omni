@@ -1,0 +1,616 @@
+{
+  "bf16_repeat": [
+    {
+      "point": "initial",
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.999992847442627,
+        "identical": true
+      },
+      "ctx": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 1.000302791595459,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-00",
+      "timestep": 1.0,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.999994158744812,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 1.0000030994415283,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-01",
+      "timestep": 0.9904716610908508,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999937415122986,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 1.0000038146972656,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-02",
+      "timestep": 0.9798020720481873,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999938011169434,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 1.0000020265579224,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-03",
+      "timestep": 0.9677731394767761,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.999994158744812,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999996423721313,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-04",
+      "timestep": 0.954107403755188,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999931454658508,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999991655349731,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-05",
+      "timestep": 0.9384464025497437,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999933242797852,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999998211860657,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-06",
+      "timestep": 0.920318603515625,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999934434890747,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999975562095642,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-07",
+      "timestep": 0.899091899394989,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999937415122986,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999983310699463,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-08",
+      "timestep": 0.873896598815918,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999936819076538,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999989867210388,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-09",
+      "timestep": 0.8435055017471313,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.999994695186615,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999982118606567,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-10",
+      "timestep": 0.8061264157295227,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.999995231628418,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999985694885254,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-11",
+      "timestep": 0.7590360641479492,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999987483024597,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999986290931702,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-12",
+      "timestep": 0.6978851556777954,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 1.0000001192092896,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999975562095642,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-13",
+      "timestep": 0.615270733833313,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 1.000003695487976,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999955892562866,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-14",
+      "timestep": 0.4974874258041382,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 1.0000016689300537,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.999995768070221,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-15",
+      "timestep": 0.3160054683685303,
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999977350234985,
+        "identical": true
+      },
+      "prediction": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.9999998807907104,
+        "identical": true
+      }
+    }
+  ],
+  "mxfp8": [
+    {
+      "point": "initial",
+      "latents": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 0.999992847442627,
+        "identical": true
+      },
+      "ctx": {
+        "rmse": 0.0,
+        "relative_rmse": 0.0,
+        "max_abs": 0.0,
+        "cosine": 1.000302791595459,
+        "identical": true
+      }
+    },
+    {
+      "point": "step-00",
+      "timestep": 1.0,
+      "latents": {
+        "rmse": 0.0015948411310091615,
+        "relative_rmse": 0.0016010509571060538,
+        "max_abs": 0.015625,
+        "cosine": 0.9999927878379822,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.06933974474668503,
+        "relative_rmse": 0.04808034375309944,
+        "max_abs": 0.421875,
+        "cosine": 0.9988458156585693,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-01",
+      "timestep": 0.9904716610908508,
+      "latents": {
+        "rmse": 0.002574614714831114,
+        "relative_rmse": 0.0026093556080013514,
+        "max_abs": 0.03125,
+        "cosine": 0.9999905228614807,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.09168478101491928,
+        "relative_rmse": 0.06625059247016907,
+        "max_abs": 0.52734375,
+        "cosine": 0.9978224635124207,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-02",
+      "timestep": 0.9798020720481873,
+      "latents": {
+        "rmse": 0.003977524116635323,
+        "relative_rmse": 0.004075048491358757,
+        "max_abs": 0.046875,
+        "cosine": 0.9999856352806091,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.15912407636642456,
+        "relative_rmse": 0.12128251045942307,
+        "max_abs": 1.63671875,
+        "cosine": 0.9926530122756958,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-03",
+      "timestep": 0.9677731394767761,
+      "latents": {
+        "rmse": 0.007118005305528641,
+        "relative_rmse": 0.007384198717772961,
+        "max_abs": 0.0625,
+        "cosine": 0.9999666810035706,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.30093511939048767,
+        "relative_rmse": 0.24582310020923615,
+        "max_abs": 2.984375,
+        "cosine": 0.9699901342391968,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-04",
+      "timestep": 0.954107403755188,
+      "latents": {
+        "rmse": 0.010922904126346111,
+        "relative_rmse": 0.011495199985802174,
+        "max_abs": 0.1171875,
+        "cosine": 0.9999273419380188,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.2975967824459076,
+        "relative_rmse": 0.2525889277458191,
+        "max_abs": 4.08984375,
+        "cosine": 0.9681257009506226,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-05",
+      "timestep": 0.9384464025497437,
+      "latents": {
+        "rmse": 0.015610591508448124,
+        "relative_rmse": 0.01670769415795803,
+        "max_abs": 0.1875,
+        "cosine": 0.9998540282249451,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.31426867842674255,
+        "relative_rmse": 0.26802143454551697,
+        "max_abs": 4.1640625,
+        "cosine": 0.9638227224349976,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-06",
+      "timestep": 0.920318603515625,
+      "latents": {
+        "rmse": 0.021537242457270622,
+        "relative_rmse": 0.02350296825170517,
+        "max_abs": 0.265625,
+        "cosine": 0.9997174143791199,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.3240680396556854,
+        "relative_rmse": 0.2794845700263977,
+        "max_abs": 3.828125,
+        "cosine": 0.9607318043708801,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-07",
+      "timestep": 0.899091899394989,
+      "latents": {
+        "rmse": 0.028789952397346497,
+        "relative_rmse": 0.032136909663677216,
+        "max_abs": 0.34375,
+        "cosine": 0.9994773864746094,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.32403063774108887,
+        "relative_rmse": 0.2803027927875519,
+        "max_abs": 3.8046875,
+        "cosine": 0.9603621959686279,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-08",
+      "timestep": 0.873896598815918,
+      "latents": {
+        "rmse": 0.037868913263082504,
+        "relative_rmse": 0.04342509061098099,
+        "max_abs": 0.4453125,
+        "cosine": 0.9990512728691101,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.3265255093574524,
+        "relative_rmse": 0.28259822726249695,
+        "max_abs": 3.83203125,
+        "cosine": 0.9596845507621765,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-09",
+      "timestep": 0.8435055017471313,
+      "latents": {
+        "rmse": 0.049579620361328125,
+        "relative_rmse": 0.0586870051920414,
+        "max_abs": 0.59375,
+        "cosine": 0.9982718229293823,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.33876654505729675,
+        "relative_rmse": 0.29278990626335144,
+        "max_abs": 4.1796875,
+        "cosine": 0.9567462205886841,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-10",
+      "timestep": 0.8061264157295227,
+      "latents": {
+        "rmse": 0.06449326127767563,
+        "relative_rmse": 0.07921105623245239,
+        "max_abs": 0.759765625,
+        "cosine": 0.9968554973602295,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.33968156576156616,
+        "relative_rmse": 0.29519370198249817,
+        "max_abs": 4.18359375,
+        "cosine": 0.955763578414917,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-11",
+      "timestep": 0.7590360641479492,
+      "latents": {
+        "rmse": 0.08466015756130219,
+        "relative_rmse": 0.10860247910022736,
+        "max_abs": 1.0107421875,
+        "cosine": 0.9940909147262573,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.3528909683227539,
+        "relative_rmse": 0.30496737360954285,
+        "max_abs": 4.234375,
+        "cosine": 0.9526638388633728,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-12",
+      "timestep": 0.6978851556777954,
+      "latents": {
+        "rmse": 0.11203362047672272,
+        "relative_rmse": 0.1500324010848999,
+        "max_abs": 1.3642578125,
+        "cosine": 0.9887096881866455,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.3569420576095581,
+        "relative_rmse": 0.31711098551750183,
+        "max_abs": 4.27734375,
+        "cosine": 0.9491780996322632,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-13",
+      "timestep": 0.615270733833313,
+      "latents": {
+        "rmse": 0.15260761976242065,
+        "relative_rmse": 0.21009087562561035,
+        "max_abs": 1.86328125,
+        "cosine": 0.9778544902801514,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.3680756390094757,
+        "relative_rmse": 0.3329699635505676,
+        "max_abs": 4.34375,
+        "cosine": 0.9439012408256531,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-14",
+      "timestep": 0.4974874258041382,
+      "latents": {
+        "rmse": 0.21815641224384308,
+        "relative_rmse": 0.28297358751296997,
+        "max_abs": 2.671875,
+        "cosine": 0.9594611525535583,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.38319942355155945,
+        "relative_rmse": 0.3692197799682617,
+        "max_abs": 4.421875,
+        "cosine": 0.9311728477478027,
+        "identical": false
+      }
+    },
+    {
+      "point": "step-15",
+      "timestep": 0.3160054683685303,
+      "latents": {
+        "rmse": 0.3685801029205322,
+        "relative_rmse": 0.38164031505584717,
+        "max_abs": 4.5,
+        "cosine": 0.9260724782943726,
+        "identical": false
+      },
+      "prediction": {
+        "rmse": 0.5600863695144653,
+        "relative_rmse": 0.4701405167579651,
+        "max_abs": 6.1875,
+        "cosine": 0.8874498009681702,
+        "identical": false
+      }
+    }
+  ]
+}
