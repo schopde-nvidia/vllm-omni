@@ -1,0 +1,3 @@
+# Committed-candidate paired-output verification
+
+RTX 5090, FLUX.3 Image Klein BF16, eager, 512 × 512, 16 steps. Current batching candidate production files at commit 090c0b6cccaf1f6d5f48b4ff6ddd93595f785ce4 were overlaid on the nightly container. Each condition generated single outputs for seeds 42 and 43 and a batch of two from seed 42. For image conditioning, the seed-42 text-to-image result served as the input and the prompt requested restyling as an oil painting. RGB root-mean-square pixel errors normalized to [0,1] are in verify.json; the images are available for inspection. Different output samples remain visually distinct. These are similarity measurements, not proof of perceptual equivalence.
