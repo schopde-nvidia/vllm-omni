@@ -1,0 +1,383 @@
+{
+  "bf16_order": [
+    "emb_in.image",
+    "txt_in",
+    "time_in.in_layer",
+    "time_in.out_layer",
+    "ref_time_in.in_layer",
+    "ref_time_in.out_layer",
+    "content_mode_blocks.image.0.qkv",
+    "content_mode_blocks.image.0.attn",
+    "content_mode_blocks.image.0.attn_out",
+    "content_mode_blocks.image.0.mlp_in",
+    "content_mode_blocks.image.0.mlp_act",
+    "content_mode_blocks.image.0.mlp_out",
+    "txt_mode_blocks.0.qkv",
+    "txt_mode_blocks.0.attn",
+    "txt_mode_blocks.0.attn_out",
+    "txt_mode_blocks.0.mlp_in",
+    "txt_mode_blocks.0.mlp_act",
+    "txt_mode_blocks.0.mlp_out",
+    "single_blocks.0.norm1.layernorm",
+    "single_blocks.0.qkv",
+    "single_blocks.0.attn",
+    "single_blocks.0.attn_out",
+    "single_blocks.0.mlp_in",
+    "single_blocks.0.mlp_act",
+    "single_blocks.0.mlp_out"
+  ],
+  "mxfp8_order": [
+    "emb_in.image",
+    "txt_in",
+    "time_in.in_layer",
+    "time_in.out_layer",
+    "ref_time_in.in_layer",
+    "ref_time_in.out_layer",
+    "content_mode_blocks.image.0.qkv",
+    "content_mode_blocks.image.0.attn",
+    "content_mode_blocks.image.0.attn_out",
+    "content_mode_blocks.image.0.mlp_in",
+    "content_mode_blocks.image.0.mlp_act",
+    "content_mode_blocks.image.0.mlp_out",
+    "txt_mode_blocks.0.qkv",
+    "txt_mode_blocks.0.attn",
+    "txt_mode_blocks.0.attn_out",
+    "txt_mode_blocks.0.mlp_in",
+    "txt_mode_blocks.0.mlp_act",
+    "txt_mode_blocks.0.mlp_out",
+    "single_blocks.0.norm1.layernorm",
+    "single_blocks.0.qkv",
+    "single_blocks.0.attn",
+    "single_blocks.0.attn_out",
+    "single_blocks.0.mlp_in",
+    "single_blocks.0.mlp_act",
+    "single_blocks.0.mlp_out"
+  ],
+  "layers": [
+    {
+      "name": "emb_in.image",
+      "input": {
+        "relative_rmse": 0.0,
+        "rmse": 0.0,
+        "identical": true
+      },
+      "output": {
+        "relative_rmse": 0.0376967117190361,
+        "rmse": 0.05860746279358864,
+        "identical": false
+      }
+    },
+    {
+      "name": "txt_in",
+      "input": {
+        "relative_rmse": 0.0,
+        "rmse": 0.0,
+        "identical": true
+      },
+      "output": {
+        "relative_rmse": 0.019725900143384933,
+        "rmse": 11.029704093933105,
+        "identical": false
+      }
+    },
+    {
+      "name": "time_in.in_layer",
+      "input": {
+        "relative_rmse": 0.0,
+        "rmse": 0.0,
+        "identical": true
+      },
+      "output": {
+        "relative_rmse": 0.019136425107717514,
+        "rmse": 0.0021906313486397266,
+        "identical": false
+      }
+    },
+    {
+      "name": "time_in.out_layer",
+      "input": {
+        "relative_rmse": 0.0629458874464035,
+        "rmse": 0.0010753392707556486,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.015587051399052143,
+        "rmse": 0.0004981004749424756,
+        "identical": false
+      }
+    },
+    {
+      "name": "ref_time_in.in_layer",
+      "input": {
+        "relative_rmse": 0.0,
+        "rmse": 0.0,
+        "identical": true
+      },
+      "output": {
+        "relative_rmse": 0.03385166823863983,
+        "rmse": 0.007459401153028011,
+        "identical": false
+      }
+    },
+    {
+      "name": "ref_time_in.out_layer",
+      "input": {
+        "relative_rmse": 0.03392435237765312,
+        "rmse": 0.0038376101292669773,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.005042347125709057,
+        "rmse": 6.332067277980968e-05,
+        "identical": false
+      }
+    },
+    {
+      "name": "content_mode_blocks.image.0.qkv",
+      "input": {
+        "relative_rmse": 0.038953330367803574,
+        "rmse": 0.014806889928877354,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.036538105458021164,
+        "rmse": 0.1386081874370575,
+        "identical": false
+      }
+    },
+    {
+      "name": "content_mode_blocks.image.0.attn",
+      "input": {
+        "relative_rmse": 0.018976889550685883,
+        "rmse": 0.018695052713155746,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.0382065549492836,
+        "rmse": 0.021507861092686653,
+        "identical": false
+      }
+    },
+    {
+      "name": "content_mode_blocks.image.0.attn_out",
+      "input": {
+        "relative_rmse": 0.0382065549492836,
+        "rmse": 0.021507861092686653,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.03534562513232231,
+        "rmse": 0.2471914291381836,
+        "identical": false
+      }
+    },
+    {
+      "name": "content_mode_blocks.image.0.mlp_in",
+      "input": {
+        "relative_rmse": 0.038953330367803574,
+        "rmse": 0.014806889928877354,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.0342501662671566,
+        "rmse": 0.05254890397191048,
+        "identical": false
+      }
+    },
+    {
+      "name": "content_mode_blocks.image.0.mlp_act",
+      "input": {
+        "relative_rmse": 0.0342501662671566,
+        "rmse": 0.05254890397191048,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.07673376798629761,
+        "rmse": 0.027807166799902916,
+        "identical": false
+      }
+    },
+    {
+      "name": "content_mode_blocks.image.0.mlp_out",
+      "input": {
+        "relative_rmse": 0.07673376798629761,
+        "rmse": 0.027807166799902916,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.07966671139001846,
+        "rmse": 0.21538160741329193,
+        "identical": false
+      }
+    },
+    {
+      "name": "txt_mode_blocks.0.qkv",
+      "input": {
+        "relative_rmse": 0.10723697394132614,
+        "rmse": 0.020535336807370186,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.037474196404218674,
+        "rmse": 0.10580220818519592,
+        "identical": false
+      }
+    },
+    {
+      "name": "txt_mode_blocks.0.attn",
+      "input": {
+        "relative_rmse": 0.03969016298651695,
+        "rmse": 0.04385378956794739,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.04836450517177582,
+        "rmse": 0.09491976350545883,
+        "identical": false
+      }
+    },
+    {
+      "name": "txt_mode_blocks.0.attn_out",
+      "input": {
+        "relative_rmse": 0.04836450517177582,
+        "rmse": 0.09491976350545883,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.04917982220649719,
+        "rmse": 1.2415788173675537,
+        "identical": false
+      }
+    },
+    {
+      "name": "txt_mode_blocks.0.mlp_in",
+      "input": {
+        "relative_rmse": 0.10723697394132614,
+        "rmse": 0.020535336807370186,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.040691159665584564,
+        "rmse": 0.09580276161432266,
+        "identical": false
+      }
+    },
+    {
+      "name": "txt_mode_blocks.0.mlp_act",
+      "input": {
+        "relative_rmse": 0.040691159665584564,
+        "rmse": 0.09580276161432266,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.0662762001156807,
+        "rmse": 0.08646170049905777,
+        "identical": false
+      }
+    },
+    {
+      "name": "txt_mode_blocks.0.mlp_out",
+      "input": {
+        "relative_rmse": 0.0662762001156807,
+        "rmse": 0.08646170049905777,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.07668951153755188,
+        "rmse": 1.3423075675964355,
+        "identical": false
+      }
+    },
+    {
+      "name": "single_blocks.0.norm1.layernorm",
+      "input": {
+        "relative_rmse": 0.027910877019166946,
+        "rmse": 31.457530975341797,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.008054554462432861,
+        "rmse": 0.00805992167443037,
+        "identical": false
+      }
+    },
+    {
+      "name": "single_blocks.0.qkv",
+      "input": {
+        "relative_rmse": 0.07172352820634842,
+        "rmse": 0.006342292297631502,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.03551803156733513,
+        "rmse": 0.03846954181790352,
+        "identical": false
+      }
+    },
+    {
+      "name": "single_blocks.0.attn",
+      "input": {
+        "relative_rmse": 0.07389255613088608,
+        "rmse": 0.09360035508871078,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.15032903850078583,
+        "rmse": 0.05918892100453377,
+        "identical": false
+      }
+    },
+    {
+      "name": "single_blocks.0.attn_out",
+      "input": {
+        "relative_rmse": 0.15032903850078583,
+        "rmse": 0.05918892100453377,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.12467090785503387,
+        "rmse": 0.4508243799209595,
+        "identical": false
+      }
+    },
+    {
+      "name": "single_blocks.0.mlp_in",
+      "input": {
+        "relative_rmse": 0.07172352820634842,
+        "rmse": 0.006342292297631502,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.06474296748638153,
+        "rmse": 0.03625355288386345,
+        "identical": false
+      }
+    },
+    {
+      "name": "single_blocks.0.mlp_act",
+      "input": {
+        "relative_rmse": 0.06474296748638153,
+        "rmse": 0.03625355288386345,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.027255866676568985,
+        "rmse": 0.023761123418807983,
+        "identical": false
+      }
+    },
+    {
+      "name": "single_blocks.0.mlp_out",
+      "input": {
+        "relative_rmse": 0.027255866676568985,
+        "rmse": 0.023761123418807983,
+        "identical": false
+      },
+      "output": {
+        "relative_rmse": 0.05655490979552269,
+        "rmse": 0.498824805021286,
+        "identical": false
+      }
+    }
+  ]
+}
