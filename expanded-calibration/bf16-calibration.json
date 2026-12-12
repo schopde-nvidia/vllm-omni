@@ -1,0 +1,79 @@
+{
+  "mode": "bf16",
+  "cases": [
+    {
+      "prompt": "A photorealistic red fox sitting in a snowy forest at sunrise, soft golden light, detailed fur, cinematic composition.",
+      "prompt_number": 1,
+      "seed": 7,
+      "filename": "bf16-p1-s7.png",
+      "seconds": 0.8019767789955949
+    },
+    {
+      "prompt": "A photorealistic red fox sitting in a snowy forest at sunrise, soft golden light, detailed fur, cinematic composition.",
+      "prompt_number": 1,
+      "seed": 42,
+      "filename": "bf16-p1-s42.png",
+      "seconds": 0.7166465489935945
+    },
+    {
+      "prompt": "A photorealistic red fox sitting in a snowy forest at sunrise, soft golden light, detailed fur, cinematic composition.",
+      "prompt_number": 1,
+      "seed": 123,
+      "filename": "bf16-p1-s123.png",
+      "seconds": 0.7118721939987154
+    },
+    {
+      "prompt": "A red sailing boat on a calm blue lake beneath snowy mountains, photorealistic.",
+      "prompt_number": 2,
+      "seed": 7,
+      "filename": "bf16-p2-s7.png",
+      "seconds": 0.712408430998039
+    },
+    {
+      "prompt": "A red sailing boat on a calm blue lake beneath snowy mountains, photorealistic.",
+      "prompt_number": 2,
+      "seed": 42,
+      "filename": "bf16-p2-s42.png",
+      "seconds": 0.7117872029994032
+    },
+    {
+      "prompt": "A red sailing boat on a calm blue lake beneath snowy mountains, photorealistic.",
+      "prompt_number": 2,
+      "seed": 123,
+      "filename": "bf16-p2-s123.png",
+      "seconds": 0.7136829940063762
+    },
+    {
+      "prompt": "A bowl of colorful fresh fruit on a wooden table, soft daylight, photorealistic.",
+      "prompt_number": 3,
+      "seed": 7,
+      "filename": "bf16-p3-s7.png",
+      "seconds": 0.7246862679967307
+    },
+    {
+      "prompt": "A bowl of colorful fresh fruit on a wooden table, soft daylight, photorealistic.",
+      "prompt_number": 3,
+      "seed": 42,
+      "filename": "bf16-p3-s42.png",
+      "seconds": 0.7148774179950124
+    },
+    {
+      "prompt": "A bowl of colorful fresh fruit on a wooden table, soft daylight, photorealistic.",
+      "prompt_number": 3,
+      "seed": 123,
+      "filename": "bf16-p3-s123.png",
+      "seconds": 0.7149847580003552
+    }
+  ],
+  "model": "black-forest-labs/flux-3-image-klein",
+  "steps": 16,
+  "size": [
+    512,
+    512
+  ],
+  "device": "NVIDIA GeForce RTX 5090",
+  "cuda_capability": [
+    12,
+    0
+  ]
+}
