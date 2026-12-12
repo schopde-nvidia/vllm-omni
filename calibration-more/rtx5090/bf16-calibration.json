@@ -1,0 +1,100 @@
+{
+  "mode": "bf16",
+  "cases": [
+    {
+      "prompt": "A portrait photograph of an elderly woman with silver hair, natural skin texture, soft window light.",
+      "prompt_number": 1,
+      "seed": 7,
+      "filename": "bf16-p1-s7.png",
+      "seconds": 0.981931768998038
+    },
+    {
+      "prompt": "A portrait photograph of an elderly woman with silver hair, natural skin texture, soft window light.",
+      "prompt_number": 1,
+      "seed": 42,
+      "filename": "bf16-p1-s42.png",
+      "seconds": 0.9099550659884699
+    },
+    {
+      "prompt": "A portrait photograph of an elderly woman with silver hair, natural skin texture, soft window light.",
+      "prompt_number": 1,
+      "seed": 123,
+      "filename": "bf16-p1-s123.png",
+      "seconds": 0.8956409139791504
+    },
+    {
+      "prompt": "A busy city street in the rain at night, reflections, pedestrians, and colorful shop signs.",
+      "prompt_number": 2,
+      "seed": 7,
+      "filename": "bf16-p2-s7.png",
+      "seconds": 0.9060517110046931
+    },
+    {
+      "prompt": "A busy city street in the rain at night, reflections, pedestrians, and colorful shop signs.",
+      "prompt_number": 2,
+      "seed": 42,
+      "filename": "bf16-p2-s42.png",
+      "seconds": 0.900438756973017
+    },
+    {
+      "prompt": "A busy city street in the rain at night, reflections, pedestrians, and colorful shop signs.",
+      "prompt_number": 2,
+      "seed": 123,
+      "filename": "bf16-p2-s123.png",
+      "seconds": 0.8965475229779258
+    },
+    {
+      "prompt": "A handwritten recipe card on a wooden table next to a cup of tea, detailed lettering.",
+      "prompt_number": 3,
+      "seed": 7,
+      "filename": "bf16-p3-s7.png",
+      "seconds": 0.9031182359904051
+    },
+    {
+      "prompt": "A handwritten recipe card on a wooden table next to a cup of tea, detailed lettering.",
+      "prompt_number": 3,
+      "seed": 42,
+      "filename": "bf16-p3-s42.png",
+      "seconds": 0.9063765780301765
+    },
+    {
+      "prompt": "A handwritten recipe card on a wooden table next to a cup of tea, detailed lettering.",
+      "prompt_number": 3,
+      "seed": 123,
+      "filename": "bf16-p3-s123.png",
+      "seconds": 0.8914214340038598
+    },
+    {
+      "prompt": "A watercolor painting of a lighthouse on rugged cliffs during a storm, dramatic waves.",
+      "prompt_number": 4,
+      "seed": 7,
+      "filename": "bf16-p4-s7.png",
+      "seconds": 0.9018931799801067
+    },
+    {
+      "prompt": "A watercolor painting of a lighthouse on rugged cliffs during a storm, dramatic waves.",
+      "prompt_number": 4,
+      "seed": 42,
+      "filename": "bf16-p4-s42.png",
+      "seconds": 0.9040494849905372
+    },
+    {
+      "prompt": "A watercolor painting of a lighthouse on rugged cliffs during a storm, dramatic waves.",
+      "prompt_number": 4,
+      "seed": 123,
+      "filename": "bf16-p4-s123.png",
+      "seconds": 0.9111624310025945
+    }
+  ],
+  "model": "black-forest-labs/flux-3-image-klein",
+  "steps": 16,
+  "size": [
+    512,
+    512
+  ],
+  "device": "NVIDIA GeForce RTX 5090",
+  "cuda_capability": [
+    12,
+    0
+  ]
+}
