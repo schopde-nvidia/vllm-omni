@@ -1,0 +1,7 @@
+# FLUX.3 online MXFP8 paired inference evidence
+
+Three text-to-image requests use BF16 source checkpoint `black-forest-labs/flux-3-image-klein` and the same initial seed (42), 512 × 512 resolution, and 16 denoising steps. Each `bf16*.png` and corresponding `mxfp8*.png` file is a matched pair. Prompt 1 is a fox in a snowy forest, prompt 2 is a red sailboat on a lake, and prompt 3 is a bowl of fruit; `inference.py` records the exact strings and run logic. The first prompt has two warmups and eight timed requests per variant, recorded in the JSON files. The other prompts are qualitative samples only.
+
+The test used the modified source from vLLM-Omni commit `d494682ab5d9353f8aeda7a20ce212ea4521db9f`, which has the same production code and tests as the draft commit; vLLM-Omni nightly base `97578a9e0d04816c07232c17487e6835b7d17c18`; image `vllm/vllm-omni@sha256:25178295e3f73d060492cbfdba365f36d335a4b1023c5b17e3bddf921ffdcaa4`; vLLM 0.34.0; torch 2.14.0+cu130; FlashInfer 0.7.3; NVIDIA RTX 5090, driver 620.70.06. Eager execution and the default cuDNN configuration were used.
+
+`image-difference-metrics.json` gives RGB pixel RMSE (normalized to 0–1), PSNR (dB), and luminance SSIM using an 11 × 11 Gaussian window (sigma 1.5) on 8-bit PNG outputs. These are paired image-difference metrics, not a validated estimate of generative model quality. They cannot establish quality across prompts or a general accuracy-loss percentage.
