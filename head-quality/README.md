@@ -1,0 +1,3 @@
+# Current PR production-file overlay validation
+
+FLUX.3 Image Klein on RTX 5090, 512 × 512, 16 steps, seed 42, eager; two warmups and eight sequential timed requests per precision. BF16 median 910.68 ms, MXFP8 734.67 ms (19.3% lower). Model loading and conversion excluded. The runtime was the nightly image noted in the root README; production files flux3_transformer.py and mxfp8_cuda.py came from PR head bdbefeedca7e333c9adc58f3c61ef886e0a55ca3. The complete PR checkout was not installed. Measurements run on a different node from the earlier 713/532 ms run and should not be directly compared across nodes.
