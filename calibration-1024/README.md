@@ -1,0 +1,3 @@
+# 1024×1024 FLUX.3 online MXFP8 calibration
+
+Same RTX 5090 and nightly source overlay as the parent experiment. Each BF16/MXFP8 pair uses the same prompt, seed, 16 steps and 1024×1024 geometry. The two manifests record prompts, settings and timings; the first request in each precision mode is cold. The remaining three requests per mode were measured sequentially without an explicit warmup protocol, so these times are exploratory rather than a controlled benchmark. RGB SSIM and PSNR use TorchMetrics 1.9.0. No threshold has been selected, and one GPU and two prompts do not establish broad quality.

@@ -1,0 +1,44 @@
+{
+  "mode": "bf16",
+  "cases": [
+    {
+      "prompt": "A photorealistic red fox sitting in a snowy forest at sunrise, soft golden light, detailed fur, cinematic composition.",
+      "prompt_number": 1,
+      "seed": 7,
+      "filename": "bf16-p1-s7.png",
+      "seconds": 7.076710330002243
+    },
+    {
+      "prompt": "A photorealistic red fox sitting in a snowy forest at sunrise, soft golden light, detailed fur, cinematic composition.",
+      "prompt_number": 1,
+      "seed": 42,
+      "filename": "bf16-p1-s42.png",
+      "seconds": 2.590931079990696
+    },
+    {
+      "prompt": "A red sailing boat on a calm blue lake beneath snowy mountains, photorealistic.",
+      "prompt_number": 2,
+      "seed": 7,
+      "filename": "bf16-p2-s7.png",
+      "seconds": 2.5949513990053674
+    },
+    {
+      "prompt": "A red sailing boat on a calm blue lake beneath snowy mountains, photorealistic.",
+      "prompt_number": 2,
+      "seed": 42,
+      "filename": "bf16-p2-s42.png",
+      "seconds": 2.598675451008603
+    }
+  ],
+  "model": "black-forest-labs/flux-3-image-klein",
+  "steps": 16,
+  "size": [
+    1024,
+    1024
+  ],
+  "device": "NVIDIA GeForce RTX 5090",
+  "cuda_capability": [
+    12,
+    0
+  ]
+}
