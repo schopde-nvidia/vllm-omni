@@ -1,0 +1,114 @@
+[
+  {
+    "mode": "eager",
+    "size": 512,
+    "steps": 16,
+    "seconds": 0.5388447849545628,
+    "image": "eager-512-16-0.png"
+  },
+  {
+    "mode": "graph",
+    "size": 512,
+    "steps": 16,
+    "seconds": 0.4194967751391232,
+    "image": "graph-512-16-1.png"
+  },
+  {
+    "mode": "eager",
+    "size": 512,
+    "steps": 16,
+    "seconds": 0.42437924910336733,
+    "image": "eager-512-16-2.png"
+  },
+  {
+    "mode": "graph",
+    "size": 512,
+    "steps": 16,
+    "seconds": 0.42011336307041347,
+    "image": "graph-512-16-3.png"
+  },
+  {
+    "mode": "eager",
+    "size": 512,
+    "steps": 30,
+    "seconds": 0.763625921914354,
+    "image": "eager-512-30-4.png"
+  },
+  {
+    "mode": "graph",
+    "size": 512,
+    "steps": 30,
+    "seconds": 0.7587416388560086,
+    "image": "graph-512-30-5.png"
+  },
+  {
+    "mode": "eager",
+    "size": 512,
+    "steps": 30,
+    "seconds": 0.7617176189087331,
+    "image": "eager-512-30-6.png"
+  },
+  {
+    "mode": "graph",
+    "size": 512,
+    "steps": 30,
+    "seconds": 0.7372613500338048,
+    "image": "graph-512-30-7.png"
+  },
+  {
+    "mode": "eager",
+    "size": 768,
+    "steps": 30,
+    "seconds": 1.4675359050743282,
+    "image": "eager-768-30-8.png"
+  },
+  {
+    "mode": "graph",
+    "size": 768,
+    "steps": 30,
+    "seconds": 1.4425712490919977,
+    "image": "graph-768-30-9.png"
+  },
+  {
+    "mode": "eager",
+    "size": 768,
+    "steps": 30,
+    "seconds": 1.4523879659827799,
+    "image": "eager-768-30-10.png"
+  },
+  {
+    "mode": "graph",
+    "size": 768,
+    "steps": 30,
+    "seconds": 1.4441843240056187,
+    "image": "graph-768-30-11.png"
+  },
+  {
+    "mode": "eager",
+    "size": 512,
+    "steps": 16,
+    "seconds": 0.4150596510153264,
+    "image": "eager-512-16-12.png"
+  },
+  {
+    "mode": "graph",
+    "size": 512,
+    "steps": 16,
+    "seconds": 0.410230556037277,
+    "image": "graph-512-16-13.png"
+  },
+  {
+    "mode": "eager",
+    "size": 512,
+    "steps": 16,
+    "seconds": 0.41709250304847956,
+    "image": "eager-512-16-14.png"
+  },
+  {
+    "mode": "graph",
+    "size": 512,
+    "steps": 16,
+    "seconds": 0.41375178401358426,
+    "image": "graph-512-16-15.png"
+  }
+]
