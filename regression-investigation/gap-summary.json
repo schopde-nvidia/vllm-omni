@@ -1,0 +1,50 @@
+{
+  "b100": {
+    "bf16": {
+      "unprofiled_median_ms": 461.1006560153328,
+      "profiled_wall_ms": 570.5258660018444,
+      "kernel_span_ms": 560.0887216796875,
+      "kernel_union_busy_ms": 374.1587255859375,
+      "no_kernel_gap_ms": 185.92999609375,
+      "quantization_kernel_ms": 0,
+      "quantization_kernel_count": 0,
+      "cuda_launch_ex_count": 128,
+      "cuda_launch_ex_inclusive_ms": 0.5364289999999997
+    },
+    "mxfp8": {
+      "unprofiled_median_ms": 822.7068700361997,
+      "profiled_wall_ms": 966.5777549380437,
+      "kernel_span_ms": 957.2096337890625,
+      "kernel_union_busy_ms": 246.86090625,
+      "no_kernel_gap_ms": 710.3487275390625,
+      "quantization_kernel_ms": 13.822913999999992,
+      "quantization_kernel_count": 2688,
+      "cuda_launch_ex_count": 5408,
+      "cuda_launch_ex_inclusive_ms": 40.14772799999999
+    }
+  },
+  "gb200": {
+    "bf16": {
+      "unprofiled_median_ms": 615.3800239553675,
+      "profiled_wall_ms": 811.8450711481273,
+      "kernel_span_ms": 805.4834619140624,
+      "kernel_union_busy_ms": 179.173576171875,
+      "no_kernel_gap_ms": 626.3098857421875,
+      "quantization_kernel_ms": 0,
+      "quantization_kernel_count": 0,
+      "cuda_launch_ex_count": 128,
+      "cuda_launch_ex_inclusive_ms": 0.6297929999999999
+    },
+    "mxfp8": {
+      "unprofiled_median_ms": 972.5223776185885,
+      "profiled_wall_ms": 1201.9552229903638,
+      "kernel_span_ms": 1196.032779296875,
+      "kernel_union_busy_ms": 157.1653154296875,
+      "no_kernel_gap_ms": 1038.8674638671876,
+      "quantization_kernel_ms": 11.259617999999996,
+      "quantization_kernel_count": 2688,
+      "cuda_launch_ex_count": 5408,
+      "cuda_launch_ex_inclusive_ms": 75.03072099999994
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "gpu": "NVIDIA Graphics Device",
+  "capability": [
+    10,
+    0
+  ],
+  "configuration": {
+    "size": "512x512",
+    "steps": 16,
+    "seed": 42,
+    "enforce_eager": true
+  },
+  "pairs": [
+    {
+      "pair": 0,
+      "baseline": 0.839057718985714,
+      "reuse": 0.8132836740696803
+    },
+    {
+      "pair": 1,
+      "reuse": 0.8148390200221911,
+      "baseline": 0.836558555951342
+    },
+    {
+      "pair": 2,
+      "baseline": 0.8356660580029711,
+      "reuse": 0.8117637679679319
+    },
+    {
+      "pair": 3,
+      "reuse": 0.8137237030314282,
+      "baseline": 0.8333867349429056
+    },
+    {
+      "pair": 4,
+      "baseline": 0.8375597529811785,
+      "reuse": 0.8124046559678391
+    },
+    {
+      "pair": 5,
+      "reuse": 0.8130382349481806,
+      "baseline": 0.8336932839592919
+    },
+    {
+      "pair": 6,
+      "baseline": 0.8357483480358496,
+      "reuse": 0.8111338400049135
+    },
+    {
+      "pair": 7,
+      "reuse": 0.8105644619790837,
+      "baseline": 0.8393536779331043
+    }
+  ],
+  "median_baseline": 0.8361534519935958,
+  "median_reuse": 0.8127214454580098,
+  "median_paired_difference": 0.024258399032987654
+}
