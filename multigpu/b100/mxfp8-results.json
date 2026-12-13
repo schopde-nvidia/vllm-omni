@@ -1,0 +1,60 @@
+{
+  "mode": "mxfp8",
+  "load_seconds": 229.64197032200173,
+  "samples_seconds": [
+    0.8347486640559509,
+    0.8357567510101944,
+    0.8357685910305008,
+    0.834029856021516,
+    0.8344268450746313,
+    0.8342869150219485,
+    0.8349171740701422,
+    0.8353332120459527
+  ],
+  "median_seconds": 0.8348329190630466,
+  "gpu_peak_allocated_bytes": 14713442304,
+  "gpu_peak_reserved_bytes": 15307112448,
+  "kernel_count": 18371,
+  "fp8_named_kernels": [
+    {
+      "name": "kernel_cutlass_kernel_flashinferquantizationkernelsmxfp8_quantizeMXFP8QuantizeSwizzledKernel_object_at__tensorptrbf16gmemalign16o1281281_tensorptri8gmemalign16o1281281_tensorptri8gmemalig_0",
+      "count": 16
+    },
+    {
+      "name": "kernel_cutlass_kernel_flashinferquantizationkernelsmxfp8_quantizeMXFP8QuantizeSwizzledKernel_object_at__tensorptrbf16gmemalign16o20480204801_tensorptri8gmemalign16o20480204801_tensorptri8_0",
+      "count": 16
+    },
+    {
+      "name": "kernel_cutlass_kernel_flashinferquantizationkernelsmxfp8_quantizeMXFP8QuantizeSwizzledKernel_object_at__tensorptrbf16gmemalign16o2562561_tensorptri8gmemalign16o2562561_tensorptri8gmemalig_0",
+      "count": 64
+    },
+    {
+      "name": "kernel_cutlass_kernel_flashinferquantizationkernelsmxfp8_quantizeMXFP8QuantizeSwizzledKernel_object_at__tensorptrbf16gmemalign16o307230721_tensorptri8gmemalign16o307230721_tensorptri8gmem_0",
+      "count": 1984
+    },
+    {
+      "name": "kernel_cutlass_kernel_flashinfergemmkernelsdense_mxfp8_gemm_warp_splitkCpAsyncMxFp8WarpSplitKKernel_object_at__tensorptri16gmemalign32o3072153615361_tensorptri16gmemalign32o153615361_tens_0",
+      "count": 64
+    },
+    {
+      "name": "kernel_cutlass_kernel_flashinferquantizationkernelsmxfp8_quantizeMXFP8QuantizeSwizzledKernel_object_at__tensorptrbf16gmemalign16o921692161_tensorptri8gmemalign16o921692161_tensorptri8gmem_0",
+      "count": 608
+    },
+    {
+      "name": "kernel_cutlass_kernel_flashinfergemmkernelsdense_mxfp8_gemm_warp_splitkCpAsyncMxFp8WarpSplitKKernel_object_at__tensorptri16gmemalign32o6144153615361_tensorptri16gmemalign32o153615361_tens_0",
+      "count": 16
+    }
+  ],
+  "gpu_name": "NVIDIA Graphics Device",
+  "gpu_capability": [
+    10,
+    0
+  ],
+  "configuration": {
+    "size": "512x512",
+    "steps": 16,
+    "seed": 42,
+    "enforce_eager": true,
+    "cudnn_lib_config": null
+  }
+}
