@@ -1,0 +1,5 @@
+# GB200 FLUX.3 MXFP8 benchmark
+
+One GB200 GPU, compute capability 10.0. BF16 checkpoint black-forest-labs/flux-3-image-klein, 512×512, 16 steps, seed 42, eager; two warmups and eight sequential timed requests per variant. Separate processes; timings exclude initialization. Nightly image `vllm/vllm-omni@sha256:25178295e3f73d060492cbfdba365f36d335a4b1023c5b17e3bddf921ffdcaa4` used the two production files from PR head bdbefeed, unchanged in head ec3567fa; the full PR checkout was not installed.
+
+BF16 median 625.48 ms; MXFP8 median 960.05 ms. Peak allocated memory was 18.66 versus 13.70 GiB. Initialization was 30.82 versus 231.98 s, including model load and any initialization-time JIT and tuning; cache state may affect this cold-start comparison. Raw timings, kernel-name counts and three paired outputs are included. `metrics.json` records RGB SSIM and PSNR for fox, sailboat and fruit prompts, using TorchMetrics and data_range=1. These metrics compare BF16 and MXFP8 and do not establish perceptual quality.
