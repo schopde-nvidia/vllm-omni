@@ -1,0 +1,5 @@
+# FLUX.3 graph replay and MXFP8 benchmark evidence
+
+FLUX.3 Image Klein, 512×512, one prompt, seed 42; 16 and 30 steps, two warmups and six timed full-generation requests per mode. The four JSON files per GPU contain raw timing samples, medians, startup duration, device label and sampled device-wide peak memory. The image filenames in the JSON identify the outputs; the images are not included in this bundle. Each mode ran sequentially in its own process. Loading, online weight conversion and graph capture are excluded from request timings. NVML memory is sampled device-wide every 10 ms, including startup. Startup verified a resident graph per worker; timed requests did not collect replay counters or a GPU trace.
+
+Source: online MXFP8 PR production code at ec3567fa and graph PR commit 1f1e9391. Image: vllm/vllm-omni@sha256:ed8f8864fe262d16ac3699c1e7b5c4e328b089a524f5a71a32193b1b47f3d52e. The directories identify the B100 and RTX 5090 jobs. These are limited single-prompt runs and do not establish concurrency or general performance.

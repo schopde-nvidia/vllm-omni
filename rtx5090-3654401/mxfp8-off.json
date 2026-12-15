@@ -1,0 +1,36 @@
+{
+  "precision": "mxfp8",
+  "graph": false,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "startup_s": 107.81606176495552,
+  "peak_nvml_used_bytes": 16581328896,
+  "memory_scope": "device-wide sampled every 10ms, includes startup and all requests",
+  "rows": [
+    {
+      "steps": 16,
+      "samples_s": [
+        0.5751247230218723,
+        0.6144582349807024,
+        0.6017073260154575,
+        0.6005331329070032,
+        0.6071862690150738,
+        0.6154051320627332
+      ],
+      "median_s": 0.6044467975152656,
+      "image": "mxfp8-graph-False-16.png"
+    },
+    {
+      "steps": 30,
+      "samples_s": [
+        1.1288438589544967,
+        1.1083317180164158,
+        1.1142787439748645,
+        1.1109807579778135,
+        1.1065720230108127,
+        1.1313546230085194
+      ],
+      "median_s": 1.112629750976339,
+      "image": "mxfp8-graph-False-30.png"
+    }
+  ]
+}

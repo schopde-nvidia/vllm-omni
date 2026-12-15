@@ -1,0 +1,36 @@
+{
+  "precision": "bf16",
+  "graph": true,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "startup_s": 96.20487360598054,
+  "peak_nvml_used_bytes": 22109421568,
+  "memory_scope": "device-wide sampled every 10ms, includes startup and all requests",
+  "rows": [
+    {
+      "steps": 16,
+      "samples_s": [
+        0.8602895219810307,
+        0.8497663200832903,
+        0.8484135700855404,
+        0.8546177319949493,
+        0.8499011188978329,
+        0.8500525070121512
+      ],
+      "median_s": 0.8499768129549921,
+      "image": "bf16-graph-True-16.png"
+    },
+    {
+      "steps": 30,
+      "samples_s": [
+        1.5625155930174515,
+        1.5733211799524724,
+        1.5786113450303674,
+        1.5749956760555506,
+        1.5778686250559986,
+        1.5882278380449861
+      ],
+      "median_s": 1.5764321505557746,
+      "image": "bf16-graph-True-30.png"
+    }
+  ]
+}
