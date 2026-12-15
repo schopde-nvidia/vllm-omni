@@ -1,0 +1,7 @@
+# FLUX.3 graph PR B100 timing evidence
+
+Graph PR commit: `4ef0f9131a112c1f45ba3cb3260b7df741f794f3`. Combined measurements additionally apply MXFP8 PR commit `4915aa61ac3ba04457a09738cee04abc53a8c9eb`. Container: `vllm/vllm-omni@sha256:ed8f8864fe262d16ac3699c1e7b5c4e328b089a524f5a71a32193b1b47f3d52e`. Two B100s, driver 595.84.01, 512x512, seed 42, one prompt, two warmups followed by six measured end-to-end requests per step count. Each mode ran in a separate process in fixed order. JSON files include raw samples and sampled peak GPU memory; referenced generated images are not included. Per-mode sampled memory is device-wide for the first visible GPU and includes startup, so it is not per-process or total multi-GPU peak memory.
+
+`graph-head-multigpu-3685414`: graph PR alone, BF16 tensor/sequence parallel on/off. `graph-mxfp8-multigpu-tp-3685892` and `graph-mxfp8-multigpu-sp-3685891`: combined PRs. Logs confirm graph capture on both ranks in graph-on cases. The combined tensor-parallel MXFP8 run logged that at least one Marlin kernel ran activations unquantized; this is mixed execution. `graph-head-review-3685354`: graph PR alone, one B100; driver 620.70.10. Different runs used different nodes and should be compared only within their corresponding experiment. The sample is small; single-GPU 30-step BF16 timings drifted.
+
+Official FLUX.3 FP8R and NVFP4 variants fail model initialization on this code with and without graphs because the base pipeline rejects quantized checkpoints; this is not a graph-capture failure.

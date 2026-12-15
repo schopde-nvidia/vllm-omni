@@ -1,0 +1,36 @@
+{
+  "precision": "mxfp8",
+  "graph": false,
+  "gpu": "NVIDIA Graphics Device",
+  "startup_s": 298.10576740885153,
+  "peak_nvml_used_bytes": 17102274560,
+  "memory_scope": "device-wide sampled every 10ms, includes startup and all requests",
+  "rows": [
+    {
+      "steps": 16,
+      "samples_s": [
+        0.8899432600010186,
+        0.8626323828939348,
+        0.8979708799161017,
+        0.8704310928005725,
+        0.871233131038025,
+        0.8613036179449409
+      ],
+      "median_s": 0.8708321119192988,
+      "image": "mxfp8-graph-False-16.png"
+    },
+    {
+      "steps": 30,
+      "samples_s": [
+        1.5768248431850225,
+        1.5740160630084574,
+        1.5736258351244032,
+        1.5842190249823034,
+        1.5822418730240315,
+        1.5772570210974663
+      ],
+      "median_s": 1.5770409321412444,
+      "image": "mxfp8-graph-False-30.png"
+    }
+  ]
+}

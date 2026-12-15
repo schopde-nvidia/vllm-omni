@@ -1,0 +1,36 @@
+{
+  "precision": "bf16",
+  "graph": false,
+  "gpu": "NVIDIA Graphics Device",
+  "startup_s": 101.68299674615264,
+  "peak_nvml_used_bytes": 23456907264,
+  "memory_scope": "device-wide sampled every 10ms, includes startup and all requests",
+  "rows": [
+    {
+      "steps": 16,
+      "samples_s": [
+        0.9500847889576107,
+        0.9484134139493108,
+        0.9432410539593548,
+        1.005022814963013,
+        0.957210032036528,
+        0.9576010410673916
+      ],
+      "median_s": 0.9536474104970694,
+      "image": "bf16-graph-False-16.png"
+    },
+    {
+      "steps": 30,
+      "samples_s": [
+        1.836855320027098,
+        1.7931779720820487,
+        1.7868562049698085,
+        1.7621232271194458,
+        1.7840378461405635,
+        1.7941911478992552
+      ],
+      "median_s": 1.7900170885259286,
+      "image": "bf16-graph-False-30.png"
+    }
+  ]
+}
